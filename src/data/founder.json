@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "title": "Founder | Rivers of Life Trust",
+    "description": "Founder introduction and message from Dr. Madhavi Ane, Founder & Managing Trustee of Rivers of Life Trust."
+  },
+  "hero": {
+    "eyebrow": "Founder",
+    "title": "Dr. Madhavi Ane",
+    "subtitle": "Founder & Managing Trustee",
+    "quote": "Service is not just an act of giving-it is a lifelong commitment to restoring hope, dignity, and humanity."
+  },
+  "message": {
+    "eyebrow": "A Message from the Founder",
+    "title": "A lifelong commitment to restoring hope, dignity, and humanity.",
+    "paragraphs": [
+      "When I founded Rivers of Life Trust in 2017, it was born from a simple yet powerful belief: every human life has value, and every individual deserves to be treated with dignity, compassion, and respect.",
+      "Growing up, I witnessed the hardships faced by underprivileged families, children deprived of opportunities, women struggling for economic independence, elderly people living in isolation, and vulnerable communities lacking access to basic necessities. These experiences deeply shaped my vision and inspired me to dedicate my life to serving society.",
+      "Rivers of Life Trust was established not merely to provide charity, but to create sustainable opportunities that empower individuals, strengthen families, and transform communities. Our mission extends beyond meeting immediate needs-we strive to restore hope, inspire confidence, and build pathways toward self-reliance and a better future.",
+      "As our journey continued, we realized that compassion must embrace every stage of human life. This vision gave birth to our flagship initiative: SOUL - Service of Unconditional Love.",
+      "SOUL represents our unwavering commitment to serve humanity with love, dignity, and compassion."
+    ]
+  },
+  "soul": {
+    "eyebrow": "SOUL Initiatives",
+    "title": "Serving humanity with love, dignity, and compassion.",
+    "items": [
+      "Through SOUL Seva Kendras, we seek to bring essential services closer to communities.",
+      "Through SOUL Akali Tereche Kendras, we strive to ensure that no one sleeps hungry.",
+      "Through the SOUL Sensory Hub, we envision creating a nurturing environment where children with Autism Spectrum Disorder and developmental disabilities receive specialized care, therapy, education, and opportunities to flourish.",
+      "Through the SOUL Final Dignity Centre, Rivers of Life Trust envisions creating compassionate community facilities where every individual receives a respectful and dignified final journey."
+    ]
+  },
+  "invitation": {
+    "eyebrow": "Join The Mission",
+    "title": "Together, we can create a society where compassion is transformed into action.",
+    "items": [
+      "No child goes to bed hungry.",
+      "Every child has access to education and opportunity.",
+      "Women are empowered to lead independent and fulfilling lives.",
+      "Persons with autism and special needs receive the care they deserve.",
+      "Elderly people are treated with love and respect.",
+      "Every human being is honoured with dignity, even in life's final journey."
+    ],
+    "closing": "Together, let us continue to serve with unconditional love and build a brighter, more compassionate future for all.",
+    "signature": "Dr. Madhavi Ane",
+    "role": "Founder & Managing Trustee",
+    "actions": [
+      { "label": "DONATE NOW", "href": "/donate" },
+      { "label": "BACK TO ABOUT", "href": "/about" }
+    ]
+  }
+}

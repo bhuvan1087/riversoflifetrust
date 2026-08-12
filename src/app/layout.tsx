@@ -1,23 +1,29 @@
 import type { Metadata } from "next";
-import { Footer } from "@/components/Footer";
-import { Header } from "@/components/Header";
-import { siteConfig } from "@/data/site";
+import { Footer } from "@/components/shared/Footer";
+import { Header } from "@/components/shared/Header";
+import homePage from "@/site-pages/home/home.json";
 import "@/styles/globals.css";
 
 export const metadata: Metadata = {
-  title: `${siteConfig.name} | ${siteConfig.tagline}`,
-  description:
-    "Official home page for Rivers of Life Trust, a registered non-profit charitable organization based in Hyderabad, Telangana."
+  title: homePage.metadata.title,
+  description: homePage.metadata.description
 };
+
+function resolvePageImage(image: { imageKey: string; alt: string }) {
+  return {
+    src: homePage.images[image.imageKey as keyof typeof homePage.images],
+    alt: image.alt
+  };
+}
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="en">
       <body>
         <a className="skip-link" href="#main-content">Skip to content</a>
-        <Header />
+        <Header content={{ ...homePage.header, logo: resolvePageImage(homePage.header.logo) }} />
         {children}
-        <Footer />
+        <Footer content={{ ...homePage.footer, logo: resolvePageImage(homePage.footer.logo) }} />
       </body>
     </html>
   );

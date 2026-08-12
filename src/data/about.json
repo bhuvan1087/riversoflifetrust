@@ -1,0 +1,120 @@
+{
+  "metadata": {
+    "title": "About Rivers of Life Trust",
+    "description": "Rivers of Life Trust is a registered non-profit charitable organization established in 2017 and based in Hyderabad, Telangana."
+  },
+  "images": {
+    "community": "/images/about/aboutUs1.jpeg"
+  },
+  "hero": {
+    "eyebrow": "About Us",
+    "title": "About Rivers of Life Trust",
+    "description": "Rivers of Life Trust is a Hyderabad-based registered non-profit charitable organization serving communities across Telangana and Andhra Pradesh.",
+    "image": {
+      "imageKey": "community",
+      "alt": "Children from a community programme"
+    }
+  },
+  "whoWeAre": {
+    "eyebrow": "Who We Are",
+    "title": "Established in 2017 with a vision for dignity, hope, and purpose.",
+    "paragraphs": [
+      "Rivers of Life Trust (ROL) is a registered non-profit charitable organization established in 2017 with a vision to build a compassionate, equitable, and empowered society where every individual has the opportunity to live with dignity, hope, and purpose.",
+      "Registered under the Indian Trust Act, 1882, the Trust has been actively serving communities across Telangana and Andhra Pradesh, focusing on sustainable social development, humanitarian assistance, education, healthcare, women's empowerment, child welfare, and community transformation.",
+      "Our work reaches marginalized communities, economically disadvantaged families, children, women, senior citizens, and persons with special needs through sustainable and community-driven initiatives."
+    ],
+    "belief": "Every human life is valuable, and every act of kindness has the power to transform generations."
+  },
+  "journey": {
+    "eyebrow": "Our Journey",
+    "title": "A commitment that grew into a trusted social development organization.",
+    "items": [
+      {
+        "label": "2017",
+        "title": "Established by Dr. Madhavi Ane",
+        "description": "Rivers of Life Trust was born from a deep personal commitment to serve humanity with compassion and integrity.",
+        "cta": {
+          "label": "MORE ABOUT FOUNDER",
+          "href": "/founder"
+        }
+      },
+      {
+        "label": "2017 onward",
+        "title": "Beyond temporary assistance",
+        "description": "The Trust was envisioned to create long-term opportunities that empower individuals to become self-reliant and live with dignity."
+      },
+      {
+        "label": "Over the years",
+        "title": "Community-driven impact",
+        "description": "Over the years, Rivers of Life Trust has collaborated with communities, volunteers, institutions, and partners to create meaningful and lasting change."
+      },
+      {
+        "label": "2026-2030",
+        "title": "Expanding with compassion",
+        "description": "The Trust is committed to expanding its humanitarian initiatives through sustainable community development programmes."
+      }
+    ]
+  },
+  "founder": {
+    "eyebrow": "Founder Introduction",
+    "title": "Dr. Madhavi Ane",
+    "role": "Founder & Managing Trustee",
+    "quote": "Service is not just an act of giving-it is a lifelong commitment to restoring hope, dignity, and humanity.",
+    "paragraphs": [
+      "When Dr. Madhavi Ane founded Rivers of Life Trust in 2017, it was born from a simple yet powerful belief: every human life has value, and every individual deserves to be treated with dignity, compassion, and respect.",
+      "Her vision was to establish an organization that would not merely provide charity, but create sustainable opportunities that empower individuals, strengthen families, and transform communities.",
+      "As the journey continued, the Trust's compassion expanded through SOUL - Service of Unconditional Love, the flagship initiative dedicated to serving humanity with love, dignity, and compassion."
+    ]
+  },
+  "areasOfService": {
+    "eyebrow": "Areas of Service",
+    "title": "Focused support for underserved communities.",
+    "description": "Rivers of Life Trust works across multiple sectors to improve the quality of life for underserved communities.",
+    "items": [
+      "Education and Child Development",
+      "Women Empowerment and Livelihood",
+      "Food Security and Hunger Relief",
+      "Health and Community Wellness",
+      "Water, Sanitation and Hygiene (WASH)",
+      "Disaster Relief and Emergency Response",
+      "Rural and Tribal Development",
+      "Skill Development and Employment Support",
+      "Elderly Care and Social Inclusion",
+      "Autism and Special Needs Support",
+      "Community Volunteer Development",
+      "Humanitarian and Compassionate Care"
+    ],
+    "cta": {
+      "label": "EXPLORE OUR WORK",
+      "href": "/soul-initiatives"
+    }
+  },
+  "commitment": {
+    "eyebrow": "Our Commitment",
+    "title": "Respect, transparency, accountability, inclusion, and sustainability.",
+    "paragraphs": [
+      "At Rivers of Life Trust, every programme is designed around the principles of respect, transparency, accountability, inclusion, and sustainability.",
+      "The Trust believes that true development is achieved when communities actively participate in creating solutions for their own future.",
+      "Its initiatives focus not only on providing assistance but also on building capacity, encouraging volunteerism, and strengthening local leadership."
+    ]
+  },
+  "lookingAhead": {
+    "eyebrow": "Looking Ahead",
+    "title": "Expanding through SOUL - Service of Unconditional Love.",
+    "paragraphs": [
+      "As Rivers of Life Trust continues its journey, it is expanding its humanitarian mission through SOUL - Service of Unconditional Love.",
+      "SOUL represents the Trust's vision of serving humanity with compassion at every stage of life-from addressing hunger and community welfare to supporting children with autism and ensuring dignity during life's final journey.",
+      "Through SOUL, the Trust aspires to create a society where every individual is valued, every family is supported, and no one is left behind."
+    ]
+  },
+  "cta": {
+    "eyebrow": "Get Involved",
+    "title": "Together, we can build a society where compassion becomes action.",
+    "description": "Every contribution creates hope. Every volunteer changes lives. Every partnership builds stronger communities.",
+    "actions": [
+      { "label": "DONATE NOW", "href": "/donate" },
+      { "label": "JOIN AS VOLUNTEER", "href": "/get-involved" },
+      { "label": "PARTNER WITH US", "href": "/csr-partnership" }
+    ]
+  }
+}

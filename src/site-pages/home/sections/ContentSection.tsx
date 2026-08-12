@@ -1,5 +1,5 @@
-import { Button } from "./Button";
-import { SectionHeader } from "./SectionHeader";
+import { Button } from "@/components/shared/Button";
+import { SectionHeader } from "@/components/shared/SectionHeader";
 
 type ContentSectionProps = {
   eyebrow: string;

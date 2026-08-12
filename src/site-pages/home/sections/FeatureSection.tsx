@@ -1,6 +1,6 @@
-import { Button } from "./Button";
-import { ImageCard } from "./ImageCard";
-import { SectionHeader } from "./SectionHeader";
+import { Button } from "@/components/shared/Button";
+import { ImageCard } from "@/components/shared/ImageCard";
+import { SectionHeader } from "@/components/shared/SectionHeader";
 
 type FeatureSectionProps = {
   eyebrow: string;
@@ -16,7 +16,7 @@ export function FeatureSection({ eyebrow, title, description, image, cta, revers
     <section className={`feature-section section-shell ${reverse ? "feature-reverse" : ""}`}>
       <div className="feature-copy">
         <SectionHeader eyebrow={eyebrow} title={title} description={description} />
-        {cta ? <Button href={cta.href} variant="secondary">{cta.label}</Button> : null}
+        {cta ? <Button href={cta.href}>{cta.label}</Button> : null}
       </div>
       <ImageCard image={image} />
     </section>

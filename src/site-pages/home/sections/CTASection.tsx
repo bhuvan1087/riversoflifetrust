@@ -1,5 +1,5 @@
-import { Button } from "./Button";
-import { ImageCard } from "./ImageCard";
+import { Button } from "@/components/shared/Button";
+import { ImageCard } from "@/components/shared/ImageCard";
 
 type CTASectionProps = {
   content: {

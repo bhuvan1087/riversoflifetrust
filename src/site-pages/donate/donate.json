@@ -1,0 +1,95 @@
+{
+  "brand": {
+    "name": "Rivers of Life Trust",
+    "primaryColor": "#AFEEEE"
+  },
+  "images": {
+    "logo": "/images/donate/logo.jpeg",
+    "upiQr": ""
+  },
+  "hero": {
+    "eyebrow": "Donate Now",
+    "title": "Make a Difference Today",
+    "body": "Your contribution can help Rivers of Life Trust continue its work of building hope, restoring dignity and transforming lives."
+  },
+  "amounts": {
+    "currency": "INR",
+    "symbol": "Rs. ",
+    "min": 100,
+    "max": 500000,
+    "presets": [500, 1000, 2500, 5000, 10000]
+  },
+  "donor": {
+    "addressRequired": false
+  },
+  "purposes": [
+    "General Donation",
+    "Education & Child Development",
+    "Food Security and Hunger Relief",
+    "Healthcare and Community Wellness",
+    "Women Empowerment",
+    "SOUL Initiatives",
+    "Community Development",
+    "Where Most Needed"
+  ],
+  "eightyG": {
+    "enabled": true,
+    "title": "80G Tax Deduction",
+    "question": "Would you like to claim the applicable deduction under Section 80G for this donation?",
+    "yesLabel": "I would like to claim the applicable deduction under Section 80G.",
+    "noLabel": "No, I do not need Section 80G documentation.",
+    "wording": "Donors seeking applicable Section 80G deduction should provide the required information accurately. The Trust will verify the donation and process the applicable receipt/documentation in accordance with its compliance process.",
+    "declaration": "I confirm that the PAN and donor information provided are accurate and belong to the donor."
+  },
+  "paymentMethods": {
+    "upiQr": {
+      "enabled": true,
+      "label": "UPI QR",
+      "title": "Scan to Donate",
+      "qrImageKey": "upiQr",
+      "qrAlt": "Rivers of Life Trust donation UPI QR code",
+      "upiId": "official-upi-id-will-be-added@upi"
+    },
+    "upiId": {
+      "enabled": true,
+      "label": "UPI ID",
+      "title": "UPI ID",
+      "upiId": "official-upi-id-will-be-added@upi"
+    },
+    "bank": {
+      "enabled": true,
+      "label": "Bank Account",
+      "title": "Bank Account Transfer",
+      "accountName": "Rivers of Life Trust",
+      "bankName": "Official bank name will be added",
+      "accountNumber": "Official account number will be added",
+      "ifsc": "Official IFSC will be added",
+      "branch": "Official branch will be added"
+    }
+  },
+  "instructions": {
+    "title": "Payment Instructions",
+    "body": "Please complete your payment using the selected UPI or bank transfer method before submitting your payment details. After completing the payment, enter the transaction reference/UTR below."
+  },
+  "whatsapp": {
+    "number": "910000000000",
+    "includePan": false,
+    "buttonLabel": "Submit Donation via WhatsApp",
+    "preparedTitle": "Donation details prepared",
+    "preparedBody": "Please send the prepared WhatsApp message to complete your submission. Your payment will be verified manually by Rivers of Life Trust.",
+    "messageIntro": "Hello Rivers of Life Trust,\n\nI would like to inform you that I have made a donation.",
+    "messageClosing": "Please verify my donation and process the applicable receipt/documentation.\n\nThank you."
+  },
+  "verification": {
+    "title": "How your donation is verified",
+    "status": "Verification Pending",
+    "notice": "This website does not verify payments, issue automatic receipts, or generate automatic 80G certificates. The Trust manually verifies each payment before processing applicable documentation.",
+    "steps": [
+      "Complete your UPI/bank payment.",
+      "Enter the UTR/payment reference.",
+      "Send the prepared WhatsApp message.",
+      "Our team verifies the transaction against the relevant bank/UPI record.",
+      "The Trust processes the applicable donation receipt/documentation."
+    ]
+  }
+}
