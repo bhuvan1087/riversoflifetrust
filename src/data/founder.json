@@ -3,6 +3,14 @@
     "title": "Founder | Rivers of Life Trust",
     "description": "Founder introduction and message from Dr. Madhavi Ane, Founder & Managing Trustee of Rivers of Life Trust."
   },
+  "images": {
+    "founderBackground": "/images/founder/founderImage.jpg"
+  },
+  "background": {
+    "enabled": false,
+    "imageKey": "founderBackground",
+    "position": "center"
+  },
   "hero": {
     "eyebrow": "Founder",
     "title": "Dr. Madhavi Ane",

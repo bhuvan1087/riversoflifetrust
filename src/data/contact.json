@@ -4,13 +4,14 @@
     "description": "Contact Rivers of Life Trust in Hyderabad, Telangana."
   },
   "images": {
+    "logo": "/images/home/logo.jpeg",
     "hero": "/images/contact/contact-hero.jpg",
     "cta": "/images/contact/contact-involved.jpeg"
   },
   "details": {
     "name": "Rivers of Life Trust",
     "location": "Hyderabad, Telangana",
-    "website": "www.riversoflife.org.in",
+    "phone": "9000000001",
     "email": "riversoflife2317@gmail.com",
     "founder": "Dr. Madhavi Ane",
     "founderRole": "Founder & Managing Trustee"
@@ -28,6 +29,10 @@
     "eyebrow": "Contact Information",
     "title": "Contact Info",
     "description": "Verified public contact information from the Trust profile.",
+    "brandLogo": {
+      "imageKey": "logo",
+      "alt": "Rivers of Life Trust logo"
+    },
     "items": [
       {
         "label": "Location",
@@ -41,10 +46,9 @@
         "note": "For enquiries, partnerships, volunteering, and support."
       },
       {
-        "label": "Website",
-        "valueKey": "website",
-        "hrefPrefix": "https://",
-        "note": "Official website listed in the Trust profile."
+        "label": "Phone",
+        "valueKey": "phone",
+        "note": "connect with us"
       },
       {
         "label": "Founder & Managing Trustee",
@@ -70,7 +74,7 @@
     "submission": {
       "mode": "mailto",
       "email": "riversoflife2317@gmail.com",
-      "subjectPrefix": "Website enquiry",
+      "subjectPrefix": "Contact enquiry",
       "successTitle": "Your message is ready",
       "successMessage": "Review the prepared enquiry below and open your email app to send it to the Trust.",
       "notConfiguredMessage": "This form is not connected to a backend service yet. No message has been sent automatically.",
@@ -110,7 +114,7 @@
       }
     },
     "buttons": {
-      "prepare": "PREPARE EMAIL",
+      "prepare": "SEND",
       "reset": "CLEAR"
     }
   },

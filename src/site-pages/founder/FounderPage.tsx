@@ -1,3 +1,4 @@
+import type { CSSProperties } from "react";
 import { Button } from "@/components/shared/Button";
 import founderPage from "@/data/founder.json";
 
@@ -12,9 +13,24 @@ function Paragraphs({ items }: { items: readonly string[] }) {
 }
 
 export function FounderPage() {
+  const backgroundImage =
+    founderPage.background.enabled && founderPage.background.imageKey
+      ? founderPage.images[founderPage.background.imageKey as keyof typeof founderPage.images]
+      : "";
+  const backgroundStyle = backgroundImage
+    ? ({
+        "--founder-bg": `url(${backgroundImage})`,
+        "--founder-bg-position": founderPage.background.position
+      } as CSSProperties)
+    : undefined;
+
   return (
     <div className="founder-page">
-      <section className="founder-profile section-shell">
+      <section
+        className="founder-profile section-shell"
+        data-has-background={Boolean(backgroundImage)}
+        style={backgroundStyle}
+      >
         <div className="founder-profile-head">
           <p className="founder-chip">{founderPage.hero.eyebrow}</p>
           <h1>{founderPage.hero.title}</h1>

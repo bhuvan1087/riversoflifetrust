@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { ImageCard } from "@/components/shared/ImageCard";
 import { SectionHeader } from "@/components/shared/SectionHeader";
 import contactPage from "@/data/contact.json";
@@ -10,7 +11,7 @@ type ImageReference = {
 };
 
 type ContactValueKey = keyof typeof contactPage.details;
-type ContactIconName = "location" | "email" | "website" | "founder";
+type ContactIconName = "location" | "email" | "phone" | "founder";
 
 function resolveImage(image: ImageReference) {
   return {
@@ -42,13 +43,10 @@ function ContactIcon({ name }: { name: ContactIconName }) {
     );
   }
 
-  if (name === "website") {
+  if (name === "phone") {
     return (
       <svg aria-hidden="true" viewBox="0 0 24 24">
-        <circle cx="12" cy="12" r="8" />
-        <path d="M4.5 12h15" />
-        <path d="M12 4c2 2.2 3 4.8 3 8s-1 5.8-3 8" />
-        <path d="M12 4c-2 2.2-3 4.8-3 8s1 5.8 3 8" />
+        <path d="M7.5 4.5 10 7l-1.6 2c.8 1.8 2.1 3.1 3.9 3.9l2-1.6 2.5 2.5-1.3 3.1c-.3.7-1 1.1-1.8.9C9.6 16.9 6.1 13.4 5.2 9.3 5 8.5 5.4 7.8 6.1 7.5l1.4-3Z" />
       </svg>
     );
   }
@@ -71,9 +69,17 @@ function ContactIcon({ name }: { name: ContactIconName }) {
   );
 }
 
-function getContactIcon(label: string): ContactIconName {
-  if (label === "Email") return "email";
-  if (label === "Website") return "website";
+function getContactLabel(valueKey: ContactValueKey, fallbackLabel: string) {
+  if (valueKey === "phone") return "Phone";
+  if (valueKey === "email") return "Email";
+  if (valueKey === "location") return "Location";
+  if (valueKey === "founder") return "Founder";
+  return fallbackLabel;
+}
+
+function getContactIcon(valueKey: ContactValueKey, label: string): ContactIconName {
+  if (valueKey === "phone") return "phone";
+  if (valueKey === "email") return "email";
   if (label.includes("Founder")) return "founder";
   return "location";
 }
@@ -88,22 +94,29 @@ function ContactInfo() {
       />
       <div className="contact-info-layout">
         <div className="contact-info-brand">
-          <span aria-hidden="true">ROL</span>
+          <Image
+            src={contactPage.images[contactPage.contactInfo.brandLogo.imageKey as keyof typeof contactPage.images]}
+            alt={contactPage.contactInfo.brandLogo.alt}
+            width={74}
+            height={74}
+          />
           <strong>{contactPage.details.name}</strong>
           <small>{contactPage.details.founderRole}</small>
         </div>
         <dl className="contact-detail-list">
         {contactPage.contactInfo.items.map((item) => {
-          const value = contactPage.details[item.valueKey as ContactValueKey];
+          const valueKey = item.valueKey as ContactValueKey;
+          const label = getContactLabel(valueKey, item.label);
+          const value = contactPage.details[valueKey];
           const href = "hrefPrefix" in item && item.hrefPrefix ? `${item.hrefPrefix}${value}` : "";
 
           return (
-            <div key={item.label}>
+            <div key={`${label}-${valueKey}`}>
               <dt>
                 <span>
-                  <ContactIcon name={getContactIcon(item.label)} />
+                  <ContactIcon name={getContactIcon(valueKey, label)} />
                 </span>
-                {item.label}
+                {label}
               </dt>
               <dd>
                 {href ? <a href={href}>{value}</a> : value}
