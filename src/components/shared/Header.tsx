@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import Image from "next/image";
+import { usePathname } from "next/navigation";
 import { useState } from "react";
 import { Button } from "./Button";
 
@@ -22,6 +23,17 @@ type HeaderProps = {
 
 export function Header({ content }: HeaderProps) {
   const [isOpen, setIsOpen] = useState(false);
+  const pathname = usePathname();
+
+  const isCurrentPath = (href: string) => {
+    if (href === "/") {
+      return pathname === "/";
+    }
+
+    return pathname === href || pathname.startsWith(`${href}/`);
+  };
+
+  const isDonateActive = isCurrentPath(content.cta.href);
 
   return (
     <header className="site-header">
@@ -51,12 +63,24 @@ export function Header({ content }: HeaderProps) {
         <span />
       </button>
       <nav id="primary-navigation" className={isOpen ? "nav nav-open" : "nav"} aria-label="Primary navigation">
-        {content.navigation.map((item) => (
-          <Link key={item.href} href={item.href} onClick={() => setIsOpen(false)}>
-            {item.label}
-          </Link>
-        ))}
-        <Button href={content.cta.href}>{content.cta.label}</Button>
+        {content.navigation.map((item) => {
+          const isActive = isCurrentPath(item.href);
+
+          return (
+            <Link
+              key={item.href}
+              className={isActive ? "nav-link nav-link-active" : "nav-link"}
+              href={item.href}
+              aria-current={isActive ? "page" : undefined}
+              onClick={() => setIsOpen(false)}
+            >
+              {item.label}
+            </Link>
+          );
+        })}
+        <Button href={content.cta.href} className={isDonateActive ? "button-active" : ""} ariaCurrent={isDonateActive ? "page" : undefined}>
+          {content.cta.label}
+        </Button>
       </nav>
     </header>
   );

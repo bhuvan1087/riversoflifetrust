@@ -113,7 +113,7 @@
     "description": "Every contribution creates hope. Every volunteer changes lives. Every partnership builds stronger communities.",
     "actions": [
       { "label": "DONATE NOW", "href": "/donate" },
-      { "label": "JOIN AS VOLUNTEER", "href": "/get-involved" },
+      { "label": "JOIN AS VOLUNTEER", "href": "/contact" },
       { "label": "PARTNER WITH US", "href": "/csr-partnership" }
     ]
   }

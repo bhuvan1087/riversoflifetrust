@@ -10,8 +10,8 @@
     "heroSlide2": "/images/home/heroSection2.jpeg",
     "heroSlide3": "/images/home/heroSection3.jpeg",
     "aboutUsHome": "/images/home/aboutusHome.jpeg",
-    "partnershipHandsAlt": "/images/home/heroSection11.jfif",
-    "soulService": "/images/home/soul-service.jpg"
+    "partnershipHandsAlt": "/images/home/partnership-hands.jpg",
+    "soulService": "/images/home/aboutusHome.jpeg"
   },
   "header": {
     "brand": "RIVERS OF LIFE TRUST",
@@ -26,6 +26,7 @@
     "navigation": [
       { "label": "Home", "href": "/" },
       { "label": "About Us", "href": "/about" },
+      { "label": "Founder", "href": "/founder" },
       { "label": "SOUL Initiatives", "href": "/soul-initiatives" },
       { "label": "Our Impact", "href": "/our-impact" },
       { "label": "CSR Partnership", "href": "/csr-partnership" },
@@ -89,10 +90,10 @@
       "enabled": true,
       "content": {
         "items": [
-          "Community Development",
-          "Humanitarian Service",
-          "Volunteer Engagement",
-          "Multiple Focus Areas"
+          { "label": "Community Development", "icon": "community" },
+          { "label": "Humanitarian Service", "icon": "humanitarian" },
+          { "label": "Volunteer Engagement", "icon": "volunteer" },
+          { "label": "Multiple Focus Areas", "icon": "focus" }
         ],
         "cta": { "label": "VIEW OUR IMPACT", "href": "/our-impact" }
       }
@@ -107,24 +108,24 @@
         "description": "SOUL is the flagship humanitarian initiative of Rivers of Life Trust, established to restore dignity, hope, and compassion at every stage of human life.",
         "initiatives": [
           {
+            "icon": "home",
             "title": "SOUL Seva Kendras",
             "description": "Community service centres that connect volunteers with local communities and provide humanitarian assistance."
           },
           {
+            "icon": "bowl",
             "title": "SOUL Akali Tereche Kendras",
             "description": "Hunger relief centres committed to ensuring that no one sleeps hungry by serving nutritious meals with dignity."
           },
           {
+            "icon": "people",
             "title": "SOUL Sensory Hub",
             "description": "A future centre dedicated to children with Autism Spectrum Disorder and developmental disabilities, providing therapy, learning support, and family guidance."
           },
           {
+            "icon": "heart",
             "title": "SOUL Final Dignity Centre",
-            "description": "A compassionate initiative ensuring that every individual receives a respectful and dignified final journey, while supporting families during difficult times."
-          },
-          {
-            "title": "SOUL Scholarships",
-            "description": "Educating and empowering deserving children through learning support."
+            "description": "A future compassionate facility ensuring that every individual receives a respectful and dignified final journey, while supporting families during difficult times."
           }
         ],
         "cta": { "label": "EXPLORE ALL INITIATIVES", "href": "/soul-initiatives" }
@@ -203,7 +204,7 @@
         },
         "actions": [
           { "label": "DONATE NOW", "href": "/donate" },
-          { "label": "VOLUNTEER", "href": "/get-involved" },
+          { "label": "VOLUNTEER", "href": "/contact" },
           { "label": "PARTNER WITH US", "href": "/csr-partnership" }
         ]
       }

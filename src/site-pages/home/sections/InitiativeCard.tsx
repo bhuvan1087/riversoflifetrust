@@ -3,6 +3,7 @@ import type { ReactNode } from "react";
 type InitiativeCardProps = {
   title: string;
   description: string;
+  icon?: string;
 };
 
 function HomeIcon() {
@@ -62,15 +63,15 @@ function CapIcon() {
 }
 
 const icons: Record<string, () => ReactNode> = {
-  "SOUL Seva Kendras": HomeIcon,
-  "SOUL Akali Tereche Kendras": BowlIcon,
-  "SOUL Sensory Hub": PeopleIcon,
-  "SOUL Final Dignity Centre": HandHeartIcon,
-  "SOUL Scholarships": CapIcon
+  home: HomeIcon,
+  bowl: BowlIcon,
+  people: PeopleIcon,
+  heart: HandHeartIcon,
+  education: CapIcon
 };
 
-export function InitiativeCard({ title, description }: InitiativeCardProps) {
-  const Icon = icons[title] ?? HomeIcon;
+export function InitiativeCard({ title, description, icon = "home" }: InitiativeCardProps) {
+  const Icon = icons[icon] ?? HomeIcon;
 
   return (
     <article className="initiative-card">

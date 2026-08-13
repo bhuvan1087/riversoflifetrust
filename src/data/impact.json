@@ -1,0 +1,146 @@
+{
+  "metadata": {
+    "title": "Our Impact | Rivers of Life Trust",
+    "description": "Verified impact focus areas and community-led approach of Rivers of Life Trust."
+  },
+  "images": {
+    "hero": "/images/impact/impact-hero.jpeg",
+    "introduction": "/images/impact/impact-introduction.jpeg",
+    "community": "/images/impact/impact-community.jpeg",
+    "partnerships": "/images/impact/impact-partnerships.jpg",
+    "cta": "/images/impact/impact-community.jpeg"
+  },
+  "hero": {
+    "eyebrow": "Our Impact",
+    "title": "Creating sustainable and meaningful change",
+    "description": "Rivers of Life Trust remains committed to improving lives across Telangana and Andhra Pradesh through community participation, volunteer engagement, and strategic partnerships.",
+    "image": {
+      "imageKey": "hero",
+      "alt": "Rivers of Life Trust humanitarian service"
+    }
+  },
+  "introduction": {
+    "eyebrow": "Impact Introduction",
+    "title": "Impact rooted in dignity, hope, and community resilience.",
+    "description": "Since its inception, Rivers of Life Trust has focused on sustainable and meaningful change in the lives of vulnerable communities. Its work is not merely to provide assistance, but to empower communities to become self-reliant and resilient.",
+    "image": {
+      "imageKey": "introduction",
+      "alt": "Community members supported through Rivers of Life Trust"
+    },
+    "cta": {
+      "label": "EXPLORE SOUL",
+      "href": "/soul-initiatives"
+    }
+  },
+  "focusAreas": {
+    "eyebrow": "Verified Focus Areas",
+    "title": "Where the Trust focuses its service",
+    "description": "The Trust profile identifies these focus areas as the verified scope of impact. No beneficiary, meal, volunteer, or centre statistics are claimed.",
+    "items": [
+      "Education and Child Development",
+      "Women Empowerment",
+      "Food Security and Hunger Relief",
+      "Healthcare and Nutrition",
+      "Water, Sanitation and Hygiene",
+      "Rural & Tribal Development",
+      "Disaster Relief",
+      "Sustainable Livelihood",
+      "Autism Support",
+      "Elderly Care",
+      "Community Volunteer Development",
+      "Humanitarian and Compassionate Care"
+    ]
+  },
+  "approach": {
+    "eyebrow": "Approach to Impact",
+    "title": "Assistance that builds capacity",
+    "description": "Rivers of Life Trust designs programmes around respect, transparency, accountability, inclusion, and sustainability.",
+    "items": [
+      {
+        "title": "Community-led change",
+        "description": "The Trust believes true development is achieved when communities actively participate in creating solutions for their own future."
+      },
+      {
+        "title": "Capacity building",
+        "description": "Its initiatives focus not only on providing assistance, but also on building capacity, encouraging volunteerism, and strengthening local leadership."
+      },
+      {
+        "title": "Compassion with professionalism",
+        "description": "The Trust combines compassion with professionalism so resources entrusted to it create meaningful and lasting social impact."
+      }
+    ]
+  },
+  "communityParticipation": {
+    "eyebrow": "Community Participation",
+    "title": "Working with communities, not around them.",
+    "description": "The Trust collaborates with communities to address immediate humanitarian needs and long-term community development. Its approach supports marginalized communities, economically disadvantaged families, children, women, senior citizens, and persons with special needs.",
+    "image": {
+      "imageKey": "community",
+      "alt": "Hands joined in community participation"
+    },
+    "cta": {
+      "label": "ABOUT THE TRUST",
+      "href": "/about"
+    }
+  },
+  "volunteerEngagement": {
+    "eyebrow": "Volunteer Engagement",
+    "title": "Volunteer networks that strengthen local action",
+    "description": "Rivers of Life Trust continues to expand its impact through volunteer engagement and community-driven initiatives. Through SOUL Seva Kendras, the Trust seeks to bring essential services closer to communities by connecting volunteers with local needs.",
+    "items": [
+      "Encouraging volunteerism",
+      "Strengthening local leadership",
+      "Connecting volunteers with local communities",
+      "Supporting awareness and community welfare programmes"
+    ]
+  },
+  "partnerships": {
+    "eyebrow": "Strategic Partnerships",
+    "title": "Partnerships that help create sustainable social impact.",
+    "description": "The Trust works with communities, volunteers, institutions, partners, government institutions, corporate organizations, donors, foundations, NGOs, philanthropists, and individual supporters to deliver programmes that restore dignity, build resilience, and promote inclusive growth.",
+    "image": {
+      "imageKey": "partnerships",
+      "alt": "Partnership support for Rivers of Life Trust"
+    },
+    "cta": {
+      "label": "CSR PARTNERSHIP",
+      "href": "/csr-partnership"
+    }
+  },
+  "futureImpact": {
+    "eyebrow": "Future Impact",
+    "title": "Expanding humanitarian initiatives with sustainable community development.",
+    "description": "The Trust's future roadmap focuses on expanding community development, hunger relief, autism support, final journey care, women and youth empowerment, and health and community welfare.",
+    "items": [
+      "Establish SOUL Seva Kendras across Telangana and Andhra Pradesh.",
+      "Establish SOUL Akali Tereche Kendras and expand community meal programmes.",
+      "Establish the SOUL Sensory Hub for autism support.",
+      "Establish SOUL Final Dignity Centres for final journey care.",
+      "Support women and youth through skill development, entrepreneurship, digital literacy, and employment support.",
+      "Organize health and community welfare initiatives including medical camps, blood donation drives, eye screening camps, nutrition awareness, and mental health awareness."
+    ]
+  },
+  "cta": {
+    "eyebrow": "Get Involved",
+    "title": "Every contribution creates hope. Every volunteer changes lives.",
+    "description": "Join Rivers of Life Trust in building stronger communities through service, partnership, and compassionate action.",
+    "image": {
+      "imageKey": "cta",
+      "alt": "Volunteers and supporters creating community impact"
+    },
+    "actions": [
+      {
+        "label": "DONATE NOW",
+        "href": "/donate"
+      },
+      {
+        "label": "VOLUNTEER",
+        "href": "/contact"
+      },
+      {
+        "label": "PARTNER WITH US",
+        "href": "/csr-partnership"
+      }
+    ]
+  }
+}

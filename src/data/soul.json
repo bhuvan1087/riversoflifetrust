@@ -1,0 +1,179 @@
+{
+  "metadata": {
+    "title": "SOUL Initiatives | Rivers of Life Trust",
+    "description": "SOUL - Service of Unconditional Love is the flagship humanitarian initiative of Rivers of Life Trust."
+  },
+  "images": {
+    "hero": "/images/soul/soul-hero.jpeg",
+    "intro": "/images/soul/soul-intro.jpeg",
+    "seva": "/images/soul/soul-seva-kendras.jpeg",
+    "hunger": "/images/soul/soul-akali-tereche-kendras.jpeg",
+    "sensory": "/images/soul/soul-sensory-hub.jpg",
+    "dignity": "/images/soul/soul-final-dignity-centre.jfif",
+    "future": "/images/soul/soul-future-vision.jpg",
+    "cta": "/images/soul/soul-intro.jpeg"
+  },
+  "hero": {
+    "eyebrow": "SOUL",
+    "title": "Service of Unconditional Love",
+    "description": "SOUL is the flagship humanitarian initiative of Rivers of Life Trust, established to restore dignity, hope, and compassion at every stage of human life.",
+    "image": {
+      "imageKey": "hero",
+      "alt": "Rivers of Life Trust community service"
+    }
+  },
+  "introduction": {
+    "eyebrow": "SOUL Introduction",
+    "title": "Serving humanity with compassion, dignity, and hope.",
+    "description": "Through SOUL, Rivers of Life Trust aims to serve humanity with compassion by addressing hunger, supporting vulnerable families, caring for children with autism, empowering communities, and ensuring dignity in life's final journey.",
+    "image": {
+      "imageKey": "intro",
+      "alt": "Hands joined together for service and partnership"
+    },
+    "cta": {
+      "label": "SUPPORT SOUL",
+      "href": "/donate"
+    }
+  },
+  "overview": {
+    "eyebrow": "Initiative Overview",
+    "title": "Four pillars of compassionate service",
+    "description": "Under SOUL, Rivers of Life Trust focuses on community service, hunger relief, autism support, and final journey care.",
+    "items": [
+      {
+        "icon": "home",
+        "title": "SOUL Seva Kendras",
+        "description": "Community service centres that connect volunteers with local communities and provide humanitarian assistance."
+      },
+      {
+        "icon": "bowl",
+        "title": "SOUL Akali Tereche Kendras",
+        "description": "Hunger Relief Centres committed to ensuring that no one sleeps hungry by serving nutritious meals with dignity."
+      },
+      {
+        "icon": "people",
+        "title": "SOUL Sensory Hub",
+        "description": "A future centre dedicated to children with Autism Spectrum Disorder and developmental disabilities, providing therapy, learning support, and family guidance."
+      },
+      {
+        "icon": "heart",
+        "title": "SOUL Final Dignity Centre",
+        "description": "A future compassionate facility ensuring that every individual receives a respectful and dignified final journey while supporting families during difficult times."
+      }
+    ]
+  },
+  "initiatives": [
+    {
+      "id": "seva-kendras",
+      "eyebrow": "Community Development",
+      "title": "SOUL Seva Kendras",
+      "status": "Planned expansion from 2026",
+      "description": "SOUL Seva Kendras are community service centres that connect volunteers with local communities and provide humanitarian assistance.",
+      "points": [
+        "Establish SOUL Seva Kendras in Telangana and Andhra Pradesh.",
+        "Strengthen village-level volunteer networks.",
+        "Conduct awareness and community welfare programmes."
+      ],
+      "image": {
+        "imageKey": "seva",
+        "alt": "Community members participating in Rivers of Life Trust service"
+      }
+    },
+    {
+      "id": "akali-tereche-kendras",
+      "eyebrow": "Hunger Relief",
+      "title": "SOUL Akali Tereche Kendras",
+      "status": "Launch planned from 2026",
+      "description": "SOUL Akali Tereche Kendras are Hunger Relief Centres committed to ensuring that no one sleeps hungry by serving nutritious meals with dignity.",
+      "points": [
+        "Establish SOUL Akali Tereche Kendras.",
+        "Expand community meal programmes.",
+        "Reduce hunger in underserved communities."
+      ],
+      "image": {
+        "imageKey": "hunger",
+        "alt": "Children and families supported through hunger relief"
+      }
+    },
+    {
+      "id": "sensory-hub",
+      "eyebrow": "Autism Support",
+      "title": "SOUL Sensory Hub",
+      "status": "Future centre planned for 2028",
+      "description": "SOUL Sensory Hub is a future centre dedicated to children with Autism Spectrum Disorder and developmental disabilities, providing therapy, learning support, and family guidance.",
+      "points": [
+        "Establish the first SOUL Sensory Hub for children with Autism.",
+        "Provide therapy, counselling, and developmental support.",
+        "Support parents and caregivers."
+      ],
+      "image": {
+        "imageKey": "sensory",
+        "alt": "Children receiving care and support"
+      }
+    },
+    {
+      "id": "final-dignity-centre",
+      "eyebrow": "Final Journey Care",
+      "title": "SOUL Final Dignity Centre",
+      "status": "Future facility planned for 2029",
+      "description": "SOUL Final Dignity Centre is envisioned as a compassionate community facility where every individual receives a respectful and dignified final journey, while families receive support during difficult times.",
+      "points": [
+        "Establish SOUL Final Dignity Centres.",
+        "Provide peaceful and respectful facilities for families, especially those without suitable space to bring their loved ones home.",
+        "Offer compassionate support during the final journey."
+      ],
+      "image": {
+        "imageKey": "dignity",
+        "alt": "Rivers of Life Trust humanitarian care"
+      }
+    }
+  ],
+  "whySoul": {
+    "eyebrow": "Why SOUL",
+    "title": "Compassion for every stage of life",
+    "description": "SOUL represents the Trust's vision of serving humanity with compassion at every stage of life - from addressing hunger and community welfare to supporting children with autism and ensuring dignity during life's final journey.",
+    "items": [
+      "No child sleeps hungry.",
+      "Every woman is empowered.",
+      "Every elderly person is respected.",
+      "Every child with autism receives the care they deserve.",
+      "Every human being is treated with dignity in their final journey."
+    ]
+  },
+  "futureVision": {
+    "eyebrow": "Future Vision",
+    "title": "Expanding humanitarian initiatives across Telangana and Andhra Pradesh.",
+    "description": "Rivers of Life Trust is committed to expanding its humanitarian initiatives over the next five years through sustainable community development programmes.",
+    "image": {
+      "imageKey": "future",
+      "alt": "Partnership and community collaboration"
+    },
+    "cta": {
+      "label": "PARTNER WITH US",
+      "href": "/csr-partnership"
+    }
+  },
+  "cta": {
+    "eyebrow": "Get Involved",
+    "title": "Together, we can transform compassion into action.",
+    "description": "Every contribution creates hope. Every volunteer changes lives. Every partnership builds stronger communities.",
+    "image": {
+      "imageKey": "cta",
+      "alt": "Volunteers joining hands for community service"
+    },
+    "actions": [
+      {
+        "label": "DONATE NOW",
+        "href": "/donate"
+      },
+      {
+        "label": "VOLUNTEER",
+        "href": "/contact"
+      },
+      {
+        "label": "CSR PARTNERSHIP",
+        "href": "/csr-partnership"
+      }
+    ]
+  }
+}

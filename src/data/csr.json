@@ -1,0 +1,146 @@
+{
+  "metadata": {
+    "title": "CSR Partnership | Rivers of Life Trust",
+    "description": "CSR partnership opportunities with Rivers of Life Trust for sustainable community impact."
+  },
+  "images": {
+    "hero": "/images/csr/csr-hero.png",
+    "collaboration": "/images/csr/csr-collaboration.jpg",
+    "volunteering": "/images/csr/csr-volunteering.jpeg",
+    "infrastructure": "/images/csr/csr-infrastructure.jpg"
+  },
+  "hero": {
+    "eyebrow": "CSR Partnership",
+    "title": "Partner with Rivers of Life Trust for sustainable social impact",
+    "description": "Rivers of Life Trust welcomes collaboration with responsible partners who want to support community-based programmes rooted in compassion, dignity, transparency, and long-term change.",
+    "image": {
+      "imageKey": "hero",
+      "alt": "Partnership support for Rivers of Life Trust"
+    }
+  },
+  "whyPartner": {
+    "eyebrow": "Why Collaborate",
+    "title": "Credible, community-based, and transparent",
+    "description": "Rivers of Life Trust is committed to maintaining high standards of transparency, accountability, and ethical governance while delivering community-based programmes that create sustainable social impact.",
+    "items": [
+      "Registered Trust",
+      "12A & 80G Registered",
+      "CSR Registered",
+      "Transparent Governance",
+      "Community-Based Programmes",
+      "Sustainable Social Impact"
+    ]
+  },
+  "opportunities": {
+    "eyebrow": "Partnership Opportunities",
+    "title": "Focused opportunities for CSR and philanthropic support",
+    "description": "The Trust profile identifies these partnership opportunities for organizations and individuals who want to support humanitarian and community development programmes.",
+    "items": [
+      {
+        "title": "Sponsor a SOUL Seva Kendra",
+        "description": "Support community service centres that connect volunteers with local communities and provide humanitarian assistance."
+      },
+      {
+        "title": "Sponsor a Hunger Relief Centre",
+        "description": "Support hunger relief through SOUL Akali Tereche Kendras and community meal programmes."
+      },
+      {
+        "title": "Sponsor Autism Therapy",
+        "description": "Support therapy, counselling, developmental support, learning support, and family guidance for children with Autism Spectrum Disorder and developmental disabilities."
+      },
+      {
+        "title": "Sponsor Children's Education",
+        "description": "Support educational programmes and child development initiatives for underprivileged children."
+      },
+      {
+        "title": "Sponsor Medical Camps",
+        "description": "Support health and community welfare initiatives such as medical camps, eye screening camps, nutrition awareness, and mental health awareness."
+      },
+      {
+        "title": "Sponsor Community Development Projects",
+        "description": "Support rural, tribal, and community welfare programmes that strengthen local participation and resilience."
+      },
+      {
+        "title": "Sponsor Women Empowerment Programmes",
+        "description": "Support skill development, livelihood opportunities, entrepreneurship, digital literacy, and employment support."
+      },
+      {
+        "title": "Sponsor a SOUL Final Dignity Centre",
+        "description": "Support compassionate facilities that provide peaceful, respectful spaces and support for families during the final journey."
+      }
+    ]
+  },
+  "collaboration": {
+    "eyebrow": "CSR Collaboration",
+    "title": "Collaborate through programmes that restore dignity and build resilience.",
+    "description": "Rivers of Life Trust works with corporate organizations, government institutions, foundations, educational institutions, NGOs, donors, philanthropists, volunteers, and communities to deliver programmes that restore dignity, build resilience, and promote inclusive growth.",
+    "image": {
+      "imageKey": "collaboration",
+      "alt": "CSR collaboration and partnership"
+    },
+    "cta": {
+      "label": "DISCUSS PARTNERSHIP",
+      "href": "/contact"
+    }
+  },
+  "employeeVolunteering": {
+    "eyebrow": "Employee Volunteering",
+    "title": "Engage employees in community-centred service",
+    "description": "The Trust's work is strengthened through volunteer engagement, community-driven initiatives, and programmes that encourage active community participation.",
+    "image": {
+      "imageKey": "volunteering",
+      "alt": "Volunteer engagement with community programmes"
+    },
+    "items": [
+      "Connect volunteers with local communities through SOUL Seva Kendras.",
+      "Support awareness and community welfare programmes.",
+      "Strengthen village-level volunteer networks.",
+      "Encourage active community participation."
+    ]
+  },
+  "infrastructureSupport": {
+    "eyebrow": "Infrastructure Support",
+    "title": "Support the facilities and systems behind long-term service",
+    "description": "The Trust profile identifies infrastructure support as a partnership opportunity. Support may strengthen community service centres, hunger relief centres, autism support, medical camps, community development projects, and final dignity centres.",
+    "image": {
+      "imageKey": "infrastructure",
+      "alt": "Infrastructure support for community programmes"
+    },
+    "cta": {
+      "label": "VIEW SOUL INITIATIVES",
+      "href": "/soul-initiatives"
+    }
+  },
+  "partnerTypes": {
+    "eyebrow": "Potential Partners",
+    "title": "Who can partner with the Trust",
+    "items": [
+      "Corporate CSR Programmes",
+      "Government Departments",
+      "Educational Institutions",
+      "Foundations",
+      "NGOs",
+      "Philanthropists",
+      "Individual Donors",
+      "Volunteers"
+    ]
+  },
+  "compliance": {
+    "eyebrow": "Trust & Compliance",
+    "title": "Governance indicators from the Trust profile",
+    "description": "Rivers of Life Trust is committed to responsible utilization of resources and compliance with applicable statutory and regulatory requirements.",
+    "items": [
+      "Registered Trust",
+      "12A Registration",
+      "80G Registration",
+      "CSR Registration",
+      "PAN Registration",
+      "Transparency",
+      "Accountability",
+      "Integrity",
+      "Financial Responsibility",
+      "Community Participation",
+      "Equal Opportunity"
+    ]
+  }
+}

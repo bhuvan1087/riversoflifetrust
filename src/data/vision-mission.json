@@ -1,0 +1,120 @@
+{
+  "metadata": {
+    "title": "Vision, Mission & Core Values | Rivers of Life Trust",
+    "description": "Vision, mission, motto, guiding philosophy, core values, and strategic objectives of Rivers of Life Trust."
+  },
+  "hero": {
+    "eyebrow": "Vision, Mission & Core Values",
+    "title": "Building dignity, hope, equality, and purpose.",
+    "description": "Rivers of Life Trust is committed to transforming lives through sustainable community development, humanitarian service, education, healthcare, livelihood support, and social empowerment."
+  },
+  "vision": {
+    "eyebrow": "Our Vision",
+    "title": "A compassionate and inclusive society for every individual.",
+    "paragraphs": [
+      "To build a compassionate and inclusive society where every individual-regardless of age, gender, religion, caste, economic status, or ability-has the opportunity to live with dignity, hope, equality, and purpose.",
+      "We envision communities where no one suffers from hunger, every child receives quality education and care, women are empowered to become self-reliant, persons with special needs receive the support they deserve, and every human being is treated with respect throughout every stage of life."
+    ]
+  },
+  "mission": {
+    "eyebrow": "Our Mission",
+    "title": "Transforming lives through sustainable service and inclusive growth.",
+    "paragraphs": [
+      "Rivers of Life Trust is committed to transforming lives through sustainable community development, humanitarian service, education, healthcare, livelihood support, and social empowerment.",
+      "We strive to create lasting impact by partnering with communities, volunteers, government institutions, corporate organizations, and donors to deliver programmes that restore dignity, build resilience, and promote inclusive growth.",
+      "Through our flagship initiative, SOUL - Service of Unconditional Love, we aim to serve humanity with compassion by addressing hunger, supporting vulnerable families, caring for children with autism, empowering women, uplifting rural communities, and ensuring dignity in life's final journey."
+    ]
+  },
+  "motto": {
+    "eyebrow": "Our Motto",
+    "title": "Serving Humanity with Compassion, Dignity, and Hope."
+  },
+  "philosophy": {
+    "eyebrow": "Our Guiding Philosophy",
+    "title": "Every act of kindness has the power to transform lives.",
+    "items": [
+      "Every child deserves love, protection, and opportunity.",
+      "Every woman deserves dignity, equality, and economic independence.",
+      "No individual should suffer from hunger or neglect.",
+      "Every person with special needs deserves acceptance, care, and equal opportunities.",
+      "Every human life deserves respect until its final moment."
+    ],
+    "closing": "We do not simply provide assistance-we build hope, restore dignity, and strengthen communities."
+  },
+  "values": {
+    "eyebrow": "Our Core Values",
+    "title": "The principles that guide every programme.",
+    "items": [
+      {
+        "icon": "heart",
+        "title": "Compassion",
+        "description": "We serve every individual with empathy, kindness, and respect."
+      },
+      {
+        "icon": "shield",
+        "title": "Integrity",
+        "description": "We uphold honesty, transparency, accountability, and ethical governance in everything we do."
+      },
+      {
+        "icon": "circle",
+        "title": "Inclusiveness",
+        "description": "We embrace diversity and serve people without discrimination based on religion, caste, gender, ethnicity, or economic background."
+      },
+      {
+        "icon": "spark",
+        "title": "Empowerment",
+        "description": "We enable individuals and communities to become self-reliant through education, skill development, and sustainable opportunities."
+      },
+      {
+        "icon": "star",
+        "title": "Excellence",
+        "description": "We are committed to delivering high-quality programmes that create measurable and lasting social impact."
+      },
+      {
+        "icon": "hands",
+        "title": "Collaboration",
+        "description": "We believe meaningful change happens when communities, volunteers, institutions, and partners work together."
+      },
+      {
+        "icon": "leaf",
+        "title": "Sustainability",
+        "description": "We design initiatives that create long-term positive change and strengthen communities for future generations."
+      }
+    ]
+  },
+  "objectives": {
+    "eyebrow": "Strategic Objectives",
+    "title": "Our primary objectives include:",
+    "items": [
+      "Promote quality education for underprivileged children.",
+      "Improve access to food, nutrition, healthcare, and hygiene.",
+      "Empower women through skill development and livelihood opportunities.",
+      "Strengthen rural and tribal communities through sustainable development.",
+      "Support children with autism and developmental disabilities through specialized programmes.",
+      "Build volunteer networks that encourage active community participation.",
+      "Provide emergency relief during disasters and humanitarian crises.",
+      "Establish centres that promote compassion, dignity, and social inclusion.",
+      "Foster partnerships with government agencies, CSR organizations, foundations, and philanthropic institutions.",
+      "Ensure that every programme is transparent, accountable, and sustainable."
+    ]
+  },
+  "closing": {
+    "eyebrow": "Our Promise",
+    "title": "Every contribution is transformed into meaningful action.",
+    "paragraphs": [
+      "At Rivers of Life Trust, every contribution-whether it is time, knowledge, resources, or financial support-is transformed into meaningful action that changes lives.",
+      "We are committed to creating a future where hope replaces despair, compassion overcomes suffering, and dignity becomes a universal right."
+    ],
+    "quote": "We believe that true service begins with compassion, grows through commitment, and leaves a legacy of hope for generations to come."
+  },
+  "cta": {
+    "eyebrow": "Get Involved",
+    "title": "Together, we can build a society where compassion becomes action.",
+    "description": "Every contribution creates hope. Every volunteer changes lives. Every partnership builds stronger communities.",
+    "actions": [
+      { "label": "DONATE NOW", "href": "/donate" },
+      { "label": "PARTNER WITH US", "href": "/csr-partnership" },
+      { "label": "BACK TO ABOUT", "href": "/about" }
+    ]
+  }
+}

@@ -19,9 +19,9 @@ type HeroSectionConfig = SectionHeaderConfig & {
   slides?: ImageReference[];
   actions: (LinkConfig & { variant: string })[];
 };
-type StatsGridConfig = { items: string[]; cta?: LinkConfig };
+type StatsGridConfig = { items: ({ label: string; icon?: string } | string)[]; cta?: LinkConfig };
 type SoulSectionConfig = SectionHeaderConfig & {
-  initiatives: { title: string; description: string }[];
+  initiatives: { title: string; description: string; icon?: string }[];
   cta?: LinkConfig;
 };
 type FeatureSectionConfig = SectionHeaderConfig & {

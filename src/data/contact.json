@@ -1,0 +1,140 @@
+{
+  "metadata": {
+    "title": "Contact Us | Rivers of Life Trust",
+    "description": "Contact Rivers of Life Trust in Hyderabad, Telangana."
+  },
+  "images": {
+    "hero": "/images/contact/contact-hero.jpg",
+    "cta": "/images/contact/contact-involved.jpeg"
+  },
+  "details": {
+    "name": "Rivers of Life Trust",
+    "location": "Hyderabad, Telangana",
+    "website": "www.riversoflife.org.in",
+    "email": "riversoflife2317@gmail.com",
+    "founder": "Dr. Madhavi Ane",
+    "founderRole": "Founder & Managing Trustee"
+  },
+  "hero": {
+    "eyebrow": "Contact Us",
+    "title": "Connect with Rivers of Life Trust",
+    "description": "Reach out to discuss volunteering, partnerships, donations, community support, or general enquiries.",
+    "image": {
+      "imageKey": "hero",
+      "alt": "Rivers of Life Trust partnership and community contact"
+    }
+  },
+  "contactInfo": {
+    "eyebrow": "Contact Information",
+    "title": "Contact Info",
+    "description": "Verified public contact information from the Trust profile.",
+    "items": [
+      {
+        "label": "Location",
+        "valueKey": "location",
+        "note": "Hyderabad, Telangana is the verified location. No precise street address is published in the supplied profile."
+      },
+      {
+        "label": "Email",
+        "valueKey": "email",
+        "hrefPrefix": "mailto:",
+        "note": "For enquiries, partnerships, volunteering, and support."
+      },
+      {
+        "label": "Website",
+        "valueKey": "website",
+        "hrefPrefix": "https://",
+        "note": "Official website listed in the Trust profile."
+      },
+      {
+        "label": "Founder & Managing Trustee",
+        "valueKey": "founder",
+        "note": "Rivers of Life Trust"
+      }
+    ]
+  },
+  "location": {
+    "eyebrow": "Location",
+    "title": "Based in Hyderabad, Telangana",
+    "description": "The Trust profile verifies Hyderabad, Telangana as the location. No precise street address is published in the supplied profile.",
+    "map": {
+      "enabled": false,
+      "label": "Hyderabad, Telangana",
+      "embedUrl": ""
+    }
+  },
+  "form": {
+    "eyebrow": "Contact Form",
+    "title": "Send an enquiry",
+    "description": "Complete the form and use the prepared email action to contact the Trust.",
+    "submission": {
+      "mode": "mailto",
+      "email": "riversoflife2317@gmail.com",
+      "subjectPrefix": "Website enquiry",
+      "successTitle": "Your message is ready",
+      "successMessage": "Review the prepared enquiry below and open your email app to send it to the Trust.",
+      "notConfiguredMessage": "This form is not connected to a backend service yet. No message has been sent automatically.",
+      "preparedTitle": "Prepared Email Message",
+      "messageIntro": "Dear Rivers of Life Trust Team,",
+      "messageClosing": "Regards"
+    },
+    "fields": {
+      "name": {
+        "label": "Name",
+        "placeholder": "Enter your name"
+      },
+      "email": {
+        "label": "Email",
+        "placeholder": "name@example.com"
+      },
+      "phone": {
+        "label": "Phone",
+        "placeholder": "Optional"
+      },
+      "subject": {
+        "label": "Subject",
+        "placeholder": "Select a subject",
+        "options": [
+          "General Enquiry",
+          "Volunteer Enquiry",
+          "Donation Support",
+          "CSR Partnership",
+          "SOUL Initiatives",
+          "Media or Events",
+          "Other"
+        ]
+      },
+      "message": {
+        "label": "Message",
+        "placeholder": "Write your message"
+      }
+    },
+    "buttons": {
+      "prepare": "PREPARE EMAIL",
+      "reset": "CLEAR"
+    }
+  },
+  "getInvolved": {
+    "eyebrow": "Get Involved",
+    "title": "Every contribution creates hope. Every volunteer changes lives.",
+    "description": "Support Rivers of Life Trust through volunteering, donations, CSR collaboration, or community participation.",
+    "image": {
+      "imageKey": "cta",
+      "alt": "Volunteers and supporters joining hands"
+    },
+    "actions": [
+      {
+        "label": "DONATE NOW",
+        "href": "/donate"
+      },
+      {
+        "label": "CSR PARTNERSHIP",
+        "href": "/csr-partnership"
+      },
+      {
+        "label": "SOUL INITIATIVES",
+        "href": "/soul-initiatives"
+      }
+    ]
+  }
+}
