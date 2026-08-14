@@ -4,10 +4,10 @@
     "description": "Founder introduction and message from Dr. Madhavi Ane, Founder & Managing Trustee of Rivers of Life Trust."
   },
   "images": {
-    "founderBackground": "/images/founder/founderImage.jpg"
+    "founderBackground": "/images/founder/founderImage.jpeg"
   },
   "background": {
-    "enabled": false,
+    "enabled": true,
     "imageKey": "founderBackground",
     "position": "center"
   },
@@ -15,11 +15,12 @@
     "eyebrow": "Founder",
     "title": "Dr. Madhavi Ane",
     "subtitle": "Founder & Managing Trustee",
-    "quote": "Service is not just an act of giving-it is a lifelong commitment to restoring hope, dignity, and humanity."
+    "quote": "Service is not just an act of giving - it is a lifelong commitment to restoring hope, dignity, and humanity."
   },
   "message": {
     "eyebrow": "A Message from the Founder",
     "title": "A lifelong commitment to restoring hope, dignity, and humanity.",
+    "introParagraphCount": 3,
     "paragraphs": [
       "When I founded Rivers of Life Trust in 2017, it was born from a simple yet powerful belief: every human life has value, and every individual deserves to be treated with dignity, compassion, and respect.",
       "Growing up, I witnessed the hardships faced by underprivileged families, children deprived of opportunities, women struggling for economic independence, elderly people living in isolation, and vulnerable communities lacking access to basic necessities. These experiences deeply shaped my vision and inspired me to dedicate my life to serving society.",

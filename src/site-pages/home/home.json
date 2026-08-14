@@ -45,14 +45,13 @@
     },
     "tagline": "Building Hope. Restoring Dignity. Transforming Lives.",
     "location": "Hyderabad, Telangana",
-    "email": "riversoflife2317@gmail.com",
+    "email": "info.riversoflife@gmail.com",
     "website": "www.riversoflife.org.in",
     "founder": "Dr. Madhavi Ane",
     "founderRole": "Founder & Managing Trustee",
     "socialLinks": [
-      { "label": "Facebook", "href": "https://www.facebook.com/", "icon": "facebook" },
-      { "label": "Instagram", "href": "https://www.instagram.com/", "icon": "instagram" },
-      { "label": "LinkedIn", "href": "https://www.linkedin.com/", "icon": "linkedin" },
+      { "label": "Facebook", "href": "https://www.facebook.com/profile.php?id=61592993145113","icon": "facebook" },
+      { "label": "Instagram", "href": "https://www.instagram.com/riversoflife_trust/", "icon": "instagram" },
       { "label": "YouTube", "href": "https://www.youtube.com/", "icon": "youtube" }
     ],
     "cta": { "label": "DONATE NOW", "href": "/donate" }

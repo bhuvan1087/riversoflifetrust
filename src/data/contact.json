@@ -11,8 +11,8 @@
   "details": {
     "name": "Rivers of Life Trust",
     "location": "Hyderabad, Telangana",
-    "phone": "9000000001",
-    "email": "riversoflife2317@gmail.com",
+    "phone": "9000968598",
+    "email": "info.riversoflife@gmail.com",
     "founder": "Dr. Madhavi Ane",
     "founderRole": "Founder & Managing Trustee"
   },
@@ -73,12 +73,8 @@
     "description": "Complete the form and use the prepared email action to contact the Trust.",
     "submission": {
       "mode": "mailto",
-      "email": "riversoflife2317@gmail.com",
+      "email": "info.riversoflife@gmail.com",
       "subjectPrefix": "Contact enquiry",
-      "successTitle": "Your message is ready",
-      "successMessage": "Review the prepared enquiry below and open your email app to send it to the Trust.",
-      "notConfiguredMessage": "This form is not connected to a backend service yet. No message has been sent automatically.",
-      "preparedTitle": "Prepared Email Message",
       "messageIntro": "Dear Rivers of Life Trust Team,",
       "messageClosing": "Regards"
     },

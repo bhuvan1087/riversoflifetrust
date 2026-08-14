@@ -1,6 +1,6 @@
 "use client";
 
-import { FormEvent, useMemo, useState } from "react";
+import { FormEvent, useState } from "react";
 
 type ContactFormConfig = {
   title: string;
@@ -9,10 +9,6 @@ type ContactFormConfig = {
     mode: string;
     email: string;
     subjectPrefix: string;
-    successTitle: string;
-    successMessage: string;
-    notConfiguredMessage: string;
-    preparedTitle: string;
     messageIntro: string;
     messageClosing: string;
   };
@@ -76,10 +72,7 @@ function buildPreparedMessage(config: ContactFormConfig, state: FormState) {
 export function ContactForm({ config }: { config: ContactFormConfig }) {
   const [state, setState] = useState<FormState>(initialState);
   const [errors, setErrors] = useState<Errors>({});
-  const [submitState, setSubmitState] = useState<"idle" | "ready" | "error">("idle");
-
-  const mailtoHref = useMemo(() => buildMailto(config, state), [config, state]);
-  const preparedMessage = useMemo(() => buildPreparedMessage(config, state), [config, state]);
+  const [submitState, setSubmitState] = useState<"idle" | "error">("idle");
 
   function update(field: keyof FormState, value: string) {
     setState((current) => ({ ...current, [field]: value }));
@@ -111,7 +104,7 @@ export function ContactForm({ config }: { config: ContactFormConfig }) {
       return;
     }
 
-    setSubmitState("ready");
+    window.location.href = buildMailto(config, state);
   }
 
   function resetForm() {
@@ -193,21 +186,6 @@ export function ContactForm({ config }: { config: ContactFormConfig }) {
         <p className="contact-form-status contact-form-error" role="alert">
           Please correct the highlighted fields.
         </p>
-      ) : null}
-
-      {submitState === "ready" ? (
-        <div className="contact-form-status contact-form-success" role="status">
-          <strong>{config.submission.successTitle}</strong>
-          <p>{config.submission.successMessage}</p>
-          <p>{config.submission.notConfiguredMessage}</p>
-          <div className="contact-prepared-message">
-            <span>{config.submission.preparedTitle}</span>
-            <pre>{preparedMessage}</pre>
-          </div>
-          <a className="button button-primary" href={mailtoHref}>
-            OPEN EMAIL APP
-          </a>
-        </div>
       ) : null}
 
       <div className="contact-form-actions">

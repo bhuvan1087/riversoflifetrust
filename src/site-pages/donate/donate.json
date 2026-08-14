@@ -72,7 +72,7 @@
     "body": "Please complete your payment using the selected UPI or bank transfer method before submitting your payment details. After completing the payment, enter the transaction reference/UTR below."
   },
   "whatsapp": {
-    "number": "910000000000",
+    "number": "9000968598",
     "includePan": false,
     "buttonLabel": "Submit Donation via WhatsApp",
     "preparedTitle": "Donation details prepared",
