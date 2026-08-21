@@ -1057,44 +1057,44 @@ body:has(.site-footer) {
   }
 
   .hero {
-    min-height: 680px;
+    min-height: 600px;
   }
 
   .hero-carousel {
-    top: auto;
-    height: 46%;
+    inset: 0;
+    height: auto;
     background: var(--color-night);
   }
 
   .hero-slide {
-    object-fit: contain;
-    object-position: center bottom;
-    transform: none;
+    object-fit: cover;
+    object-position: center top;
+    transform: scale(1.01);
   }
 
   .hero-overlay {
     background:
-      linear-gradient(180deg, rgba(6, 27, 38, 0.96) 0%, rgba(6, 27, 38, 0.9) 48%, rgba(6, 27, 38, 0.5) 68%, rgba(6, 27, 38, 0.78) 100%),
-      linear-gradient(90deg, rgba(6, 27, 38, 0.66), rgba(12, 61, 79, 0.42));
+      linear-gradient(180deg, rgba(6, 27, 38, 0.94) 0%, rgba(6, 27, 38, 0.76) 48%, rgba(6, 27, 38, 0.5) 100%),
+      linear-gradient(90deg, rgba(6, 27, 38, 0.66), rgba(12, 61, 79, 0.36));
   }
 
   .hero-frame {
     align-content: start;
     gap: 10px;
-    padding-top: 94px;
-    padding-bottom: 54px;
+    padding-top: 128px;
+    padding-bottom: 38px;
   }
 
   .hero-dots {
     right: auto;
-    bottom: 20px;
+    bottom: 14px;
     left: 0;
     gap: 10px;
     align-items: center;
   }
 
   .hero h1 {
-    font-size: clamp(1.78rem, 8.8vw, 2.35rem);
+    font-size: clamp(1.66rem, 8.2vw, 2.18rem);
   }
 
   .hero-copy > p:not(.eyebrow) {
@@ -1269,7 +1269,7 @@ body:has(.site-footer) {
   }
 
   .hero {
-    min-height: 660px;
+    min-height: 590px;
   }
 
   .hero .eyebrow {
@@ -1282,8 +1282,8 @@ body:has(.site-footer) {
   }
 
   .hero-frame {
-    padding-top: 126px;
-    padding-bottom: 50px;
+    padding-top: 124px;
+    padding-bottom: 34px;
   }
 
   .hero-copy > p:not(.eyebrow) {
