@@ -1,0 +1,101 @@
+{
+  "hero": {
+    "eyebrow": "Gallery",
+    "title": "Rivers of Life Trust Gallery",
+    "description": "A curated visual collections."
+  },
+  "itemsPerPage": 8,
+  "categories": [
+    { "id": "all", "label": "All" },
+    { "id": "community", "label": "Community Activities" },
+    { "id": "soul", "label": "SOUL Initiatives" },
+    { "id": "partnerships", "label": "Partnerships" },
+    { "id": "identity", "label": "Trust Identity" }
+  ],
+  "items": [
+    {
+      "id": "community-children",
+      "image": "/images/about/community-children.jfif",
+      "alt": "Children sitting together and smiling",
+      "caption": "Children and community.",
+      "category": "community"
+    },
+    {
+      "id": "home-community-moment",
+      "image": "/images/home/heroSection2.jpeg",
+      "alt": "Community members gathered during a programme",
+      "caption": "Community programme moment.",
+      "category": "community"
+    },
+    {
+      "id": "impact-community",
+      "image": "/images/impact/impact-community.jpeg",
+      "alt": "Women gathered outside a community building",
+      "caption": "Community participation.",
+      "category": "community"
+    },
+    {
+      "id": "soul-seva-kendras",
+      "image": "/images/soul/soul-seva-kendras.jpeg",
+      "alt": "People receiving support through a community service activity",
+      "caption": "SOUL Seva Kendras.",
+      "category": "soul"
+    },
+    {
+      "id": "soul-akali-tereche-kendras",
+      "image": "/images/soul/soul-akali-tereche-kendras.jpeg",
+      "alt": "Food support activity with community members",
+      "caption": "SOUL Akali Tereche Kendras.",
+      "category": "soul"
+    },
+    {
+      "id": "soul-sensory-hub",
+      "image": "/images/soul/soul-sensory-hub.jpg",
+      "alt": "Child-focused learning and therapy visual",
+      "caption": "SOUL Sensory Hub.",
+      "category": "soul"
+    },
+    {
+      "id": "soul-final-dignity-centre",
+      "image": "/images/soul/soul-final-dignity-centre.jfif",
+      "alt": "Care and dignity themed visual",
+      "caption": "SOUL Final Dignity Centre.",
+      "category": "soul"
+    },
+    {
+      "id": "csr-collaboration",
+      "image": "/images/csr/csr-collaboration.jpg",
+      "alt": "Hands joined together in collaboration",
+      "caption": "Collaboration and partnership.",
+      "category": "partnerships"
+    },
+    {
+      "id": "csr-volunteering",
+      "image": "/images/csr/csr-volunteering.jpeg",
+      "alt": "People participating in a volunteering activity",
+      "caption": "Employee volunteering and participation.",
+      "category": "partnerships"
+    },
+    {
+      "id": "trust-logo",
+      "image": "/images/home/logo.jpeg",
+      "alt": "Rivers of Life Trust logo",
+      "caption": "Rivers of Life Trust identity mark.",
+      "category": "identity"
+    },
+    {
+      "id": "founder-image",
+      "image": "/images/founder/founderImage.jpeg",
+      "alt": "Founder and Managing Trustee Dr. Madhavi Ane",
+      "caption": "Founder and Managing Trustee.",
+      "category": "identity"
+    }
+  ],
+  "cta": {
+    "eyebrow": "Get Involved",
+    "title": "Be part of the work behind these moments",
+    "description": "Connect with Rivers of Life Trust to volunteer, partner, or support community-focused initiatives.",
+    "primaryAction": { "label": "Get Involved", "href": "/get-involved" },
+    "secondaryAction": { "label": "Contact Us", "href": "/contact" }
+  }
+}

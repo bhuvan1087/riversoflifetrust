@@ -30,9 +30,8 @@
       { "label": "SOUL Initiatives", "href": "/soul-initiatives" },
       { "label": "Our Impact", "href": "/our-impact"},
       { "label": "CSR Partnership", "href": "/csr-partnership" },
-      { "label": "News & Events", "href": "/news-events", "comingSoon": { "title": "Coming Soon" } },
-      { "label": "Gallery", "href": "/gallery", "comingSoon": { "title": "Coming Soon" } },
-      { "label": "Get Involved", "href": "/get-involved" },
+      { "label": "News & Events", "href": "/news-events" },
+      { "label": "Gallery", "href": "/gallery" },
       { "label": "Contact", "href": "/contact" }
     ],
     "cta": { "label": "DONATE NOW", "href": "/donate" }
@@ -216,4 +215,3 @@
     }
   ]
 }
-

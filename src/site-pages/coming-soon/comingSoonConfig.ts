@@ -5,10 +5,19 @@ type ComingSoonConfig = {
   title: string;
 };
 
-export function getComingSoonConfig(href: string): ComingSoonConfig | null {
-  const item = homePage.header.navigation.find((navItem) => navItem.href === href);
+type NavigationItem = {
+  label: string;
+  href: string;
+  comingSoon?: {
+    title: string;
+  };
+};
 
-  if (!item || !("comingSoon" in item) || !item.comingSoon) {
+export function getComingSoonConfig(href: string): ComingSoonConfig | null {
+  const navigation = homePage.header.navigation as NavigationItem[];
+  const item = navigation.find((navItem) => navItem.href === href);
+
+  if (!item?.comingSoon) {
     return null;
   }
 

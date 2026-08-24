@@ -1,0 +1,137 @@
+{
+  "mode": "sample",
+  "notice": "Official updates and event details will be published here after verification by the Trust team.",
+  "hero": {
+    "eyebrow": "News & Events",
+    "title": "News and Events",
+    "description": "Stay informed about Trust updates, upcoming programmes and recent community activities."
+  },
+  "categories": [
+    { "id": "all", "label": "All" },
+    { "id": "news", "label": "News" },
+    { "id": "upcoming", "label": "Upcoming Events" },
+    { "id": "past", "label": "Previous Events" }
+  ],
+  "news": [
+    {
+      "id": "sample-news-community-update",
+      "status": "sample",
+      "category": "news",
+      "title": "Community service update placeholder",
+      "summary": "Use this space for a verified update about community service activities once approved details are available.",
+      "date": "Sample date",
+      "cta": { "label": "Contact for Details", "href": "/contact" }
+    },
+    {
+      "id": "sample-news-soul-update",
+      "status": "sample",
+      "category": "news",
+      "title": "SOUL initiative update placeholder",
+      "summary": "Use this space for an approved update related to SOUL initiatives, service centres or programme progress.",
+      "date": "Sample date",
+      "cta": { "label": "Contact for Details", "href": "/contact" }
+    },
+    {
+      "id": "sample-news-volunteer-note",
+      "status": "sample",
+      "category": "news",
+      "title": "Volunteer participation note placeholder",
+      "summary": "Use this space to share verified volunteer engagement updates after review and approval.",
+      "date": "Sample date",
+      "cta": { "label": "Get Involved", "href": "/get-involved" }
+    },
+    {
+      "id": "sample-news-partnership-note",
+      "status": "sample",
+      "category": "news",
+      "title": "Partnership announcement placeholder",
+      "summary": "Use this space for a verified partnership or collaboration announcement. Do not publish until partner details are approved.",
+      "date": "Sample date",
+      "cta": { "label": "Partner With Us", "href": "/csr-partnership" }
+    }
+  ],
+  "upcomingEvents": [
+    {
+      "id": "sample-upcoming-community-programme",
+      "status": "sample",
+      "category": "upcoming",
+      "title": "Community programme placeholder",
+      "summary": "Add approved upcoming programme details here, including date, venue and participation information when available.",
+      "date": "To be announced",
+      "location": "To be confirmed",
+      "cta": { "label": "Enquire", "href": "/contact" }
+    },
+    {
+      "id": "sample-upcoming-volunteer-drive",
+      "status": "sample",
+      "category": "upcoming",
+      "title": "Volunteer drive placeholder",
+      "summary": "Add verified volunteer activity details here once the schedule and participation process are confirmed.",
+      "date": "To be announced",
+      "location": "To be confirmed",
+      "cta": { "label": "Get Involved", "href": "/get-involved" }
+    },
+    {
+      "id": "sample-upcoming-awareness-session",
+      "status": "sample",
+      "category": "upcoming",
+      "title": "Awareness session placeholder",
+      "summary": "Use this item for an approved awareness session, community meeting or outreach event once confirmed.",
+      "date": "To be announced",
+      "location": "To be confirmed",
+      "cta": { "label": "Contact Us", "href": "/contact" }
+    }
+  ],
+  "pastEvents": [
+    {
+      "id": "sample-past-community-service",
+      "status": "sample",
+      "category": "past",
+      "title": "Completed community service placeholder",
+      "summary": "Use this space for verified details of a completed community service activity after approval.",
+      "date": "Sample completed date",
+      "location": "To be confirmed",
+      "cta": { "label": "Know More", "href": "/contact" }
+    },
+    {
+      "id": "sample-past-food-support",
+      "status": "sample",
+      "category": "past",
+      "title": "Food support activity placeholder",
+      "summary": "Use this space for approved details of a completed hunger relief or food support activity.",
+      "date": "Sample completed date",
+      "location": "To be confirmed",
+      "cta": { "label": "Know More", "href": "/contact" }
+    },
+    {
+      "id": "sample-past-health-outreach",
+      "status": "sample",
+      "category": "past",
+      "title": "Health outreach placeholder",
+      "summary": "Use this space for verified details of a completed health, nutrition or care-related outreach event.",
+      "date": "Sample completed date",
+      "location": "To be confirmed",
+      "cta": { "label": "Know More", "href": "/contact" }
+    }
+  ],
+  "emptyStates": {
+    "news": {
+      "title": "No verified news published yet",
+      "description": "Verified news updates will appear here once approved for publication."
+    },
+    "upcomingEvents": {
+      "title": "No upcoming events published yet",
+      "description": "Verified upcoming events will appear here once approved for publication."
+    },
+    "pastEvents": {
+      "title": "No previous events published yet",
+      "description": "Verified previous events will appear here once approved for publication."
+    }
+  },
+  "cta": {
+    "eyebrow": "Stay Connected",
+    "title": "Share verified updates with the Trust",
+    "description": "Contact Rivers of Life Trust for news, event information or approved announcements.",
+    "primaryAction": { "label": "Contact Us", "href": "/contact" }
+  }
+}

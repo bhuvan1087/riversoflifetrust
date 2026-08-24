@@ -1,12 +1,5 @@
-import { ComingSoonPage } from "@/site-pages/coming-soon/ComingSoonPage";
-import { getComingSoonConfig } from "@/site-pages/coming-soon/comingSoonConfig";
+import { GalleryPage } from "@/site-pages/gallery/GalleryPage";
 
 export default function GalleryRoute() {
-  const comingSoon = getComingSoonConfig("/gallery");
-
-  return (
-    <main id="main-content">
-      <ComingSoonPage page={comingSoon ?? { eyebrow: "Gallery", title: "Coming Soon" }} />
-    </main>
-  );
+  return <GalleryPage />;
 }
