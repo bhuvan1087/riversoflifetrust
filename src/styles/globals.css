@@ -4259,3 +4259,144 @@ body:has(.site-footer) {
     width: 100%;
   }
 }
+
+/* Gallery compact sizing */
+.gallery-toolbar h2 {
+  font-size: clamp(1.45rem, 2.4vw, 2.05rem);
+}
+
+.gallery-kicker {
+  font-size: 0.78rem;
+}
+
+.gallery-tabs {
+  gap: 8px;
+}
+
+.gallery-tab {
+  min-height: 30px;
+  font-size: 0.74rem;
+  padding: 4px 10px;
+}
+
+.gallery-pagination {
+  gap: 6px;
+  margin-top: 14px;
+}
+
+.gallery-pagination button {
+  min-width: 34px;
+  min-height: 30px;
+  font-size: 0.78rem;
+  padding: 5px 9px;
+}
+
+@media (max-width: 640px) {
+  .gallery-toolbar h2 {
+    font-size: clamp(1.25rem, 7vw, 1.7rem);
+  }
+
+  .gallery-tab {
+    padding-inline: 6px;
+  }
+}
+
+/* SEO/mobile readiness refinements */
+iframe,
+video,
+canvas,
+svg {
+  max-width: 100%;
+}
+
+p,
+li,
+dd,
+figcaption,
+.card,
+.section-header,
+.contact-detail-list,
+.site-footer {
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 1180px) {
+  .site-header {
+    align-items: flex-start;
+  }
+
+  .menu-toggle {
+    display: block;
+    flex: 0 0 44px;
+  }
+
+  .nav {
+    position: absolute;
+    top: calc(100% + 8px);
+    right: 0;
+    left: 0;
+    display: none;
+    flex-direction: column;
+    align-items: stretch;
+    max-height: calc(100vh - 118px);
+    overflow-y: auto;
+    padding: 16px;
+    background: rgba(6, 27, 38, 0.97);
+    border: 1px solid rgba(175, 238, 238, 0.2);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-strong);
+  }
+
+  .nav-open {
+    display: flex;
+  }
+
+  .nav a:not(.button),
+  .nav .button {
+    min-height: 44px;
+  }
+
+  .nav a:not(.button) {
+    display: flex;
+    align-items: center;
+    padding: 10px 8px;
+  }
+
+  .nav .button {
+    width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  .section-shell,
+  .gallery-shell,
+  .news-updates-shell,
+  .donation-shell {
+    max-width: calc(100vw - 24px);
+  }
+
+  .brand {
+    min-width: 0;
+  }
+
+  .brand strong,
+  .brand small {
+    overflow-wrap: normal;
+  }
+
+  .button,
+  button,
+  input,
+  select,
+  textarea {
+    max-width: 100%;
+  }
+
+  .gallery-grid,
+  .initiative-grid,
+  .values-grid,
+  .service-list,
+  .stats-grid {
+    min-width: 0;
+  }
+}

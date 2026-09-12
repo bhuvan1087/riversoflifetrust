@@ -28,7 +28,7 @@
   "contactInfo": {
     "eyebrow": "Contact Information",
     "title": "Contact Info",
-    "description": "Verified public contact information from the Trust profile.",
+    "description": "Verified public contact information -----.",
     "brandLogo": {
       "imageKey": "logo",
       "alt": "Rivers of Life Trust logo"
@@ -36,8 +36,7 @@
     "items": [
       {
         "label": "Location",
-        "valueKey": "location",
-        "note": "Hyderabad, Telangana is the verified location. No precise street address is published in the supplied profile."
+        "valueKey": "location"
       },
       {
         "label": "Email",
@@ -60,7 +59,7 @@
   "location": {
     "eyebrow": "Location",
     "title": "Based in Hyderabad, Telangana",
-    "description": "The Trust profile verifies Hyderabad, Telangana as the location. No precise street address is published in the supplied profile.",
+    "description": "The Trust profile verifies Hyderabad, Telangana as the location.---.",
     "map": {
       "enabled": false,
       "label": "Hyderabad, Telangana",
