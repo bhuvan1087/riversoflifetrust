@@ -10,7 +10,8 @@
     { "id": "community", "label": "Community Activities" },
     { "id": "soul", "label": "SOUL Initiatives" },
     { "id": "partnerships", "label": "Partnerships" },
-    { "id": "identity", "label": "Trust Identity" }
+    { "id": "identity", "label": "Trust Identity" },
+	{ "id": "awards", "label": "Awards" }
   ],
   "items": [
     {
@@ -89,7 +90,64 @@
       "alt": "Founder and Managing Trustee Dr. Madhavi Ane",
       "caption": "Founder and Managing Trustee.",
       "category": "identity"
+    },
+	{
+      "id": "awards-image1",
+      "image": "/images/awards/award1.jpeg",
+      "alt": "Women Excellence Dr. Madhavi Ane",
+      "caption": "Women Excellence.",
+      "category": "awards"
+    },
+	{
+      "id": "awards-image2",
+      "image": "/images/awards/award2.png",
+      "alt": "Global Achiever Dr. Madhavi Ane",
+      "caption": "Global Achiever.",
+      "category": "awards"
+    },{
+      "id": "awards-image3",
+      "image": "/images/awards/award3.png",
+      "alt": "Lifetime Achievement Trustee Dr. Madhavi Ane",
+      "caption": "Lifetime Achievement.",
+      "category": "awards"
+    },{
+      "id": "awards-image4",
+      "image": "/images/awards/award4.jpeg",
+      "alt": "UN International Peace Council Trustee Dr. Madhavi Ane",
+      "caption": "UN International Peace Council.",
+      "category": "awards"
+    },{
+      "id": "awards-image5",
+      "image": "/images/awards/award5.jpg",
+      "alt": "Women of the Charity Award Trustee Dr. Madhavi Ane",
+      "caption": "Women of the Charity Award.",
+      "category": "awards"
+    },{
+      "id": "awards-image6",
+      "image": "/images/awards/award6.jpg",
+      "alt": "Best Women Leadership International Award 2020 Dr. Madhavi Ane",
+      "caption": "Best Women Leadership International Award 2020.",
+      "category": "awards"
+    },{
+      "id": "awards-image7",
+      "image": "/images/awards/award7.jpg",
+      "alt": "Global Human Peace University – Excellence in Social Service Dr. Madhavi Ane",
+      "caption": "Global Human Peace University – Excellence in Social Service.",
+      "category": "awards"
+    },{
+      "id": "awards-image8",
+      "image": "/images/awards/award8.jpg",
+      "alt": "Global Human Peace University Dr. Madhavi Ane",
+      "caption": "Global Human Peace University.",
+      "category": "awards"
+    },{
+      "id": "awards-image9",
+      "image": "/images/awards/award9.jpg",
+      "alt": "Lifetime Achievement Award Dr. Madhavi Ane",
+      "caption": "Lifetime Achievement Award.",
+      "category": "awards"
     }
+	
   ],
   "cta": {
     "eyebrow": "Get Involved",
